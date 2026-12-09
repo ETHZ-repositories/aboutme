@@ -83,7 +83,7 @@ B.tech in Agricultural Engineering | July 2009 - June 2013
 
 2. **Gupta, S.**, Scheper, S., Alewell, C.: *Mapping Swiss Soil Bulk Density at 30 m Resolution: Insights from Machine Learning, Environmental Covariates, and National Data*,  **International Journal of Applied Earth Observation and Geoinformation**, [2026](https://www.sciencedirect.com/science/article/pii/S1569843226000282), [Dataset](https://doi.org/10.5281/zenodo.15274427)
 
-3. **Gupta, S.**, Scheper, S., Borrelli, P., Panagos, P., Alewell, C.: *Soil erosion as a driver of eutrophication: an analysis of European lakes using Sentinel-2 satellite data*. **Climate Change Biology**, 31(9), e70494, [2025](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.70494)
+3. **Gupta, S.**, Scheper, S., Borrelli, P., Panagos, P., Alewell, C.: *Soil erosion as a driver of eutrophication: an analysis of European lakes using Sentinel-2 satellite data*. **Global Change Biology**, 31(9), e70494, [2025](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.70494)
 
 4. Alewell, C., **Gupta, S.** (Joint First Author), Poulenard, J., Niquille, N., Kaiser, A., Shokri, N., Scheper, S., Gross-Schmölders, M., Robinson, D., Campbell, G., Kabala, C., Lang, F., Dise, N., Panagos, P., Borrelli, P.: *Assessing soil health quantitatively at European scale considering soil genesis*, **Journal of Plant Nutrition and Soil Science**, [2025](https://doi.org/10.1002/jpln.70034), [Interactive map](https://www.google.com/maps/d/u/0/edit?mid=1LdyqCR4hiMQz2J8JLLroSd4LxWPTlok&ll=50.65972428842939%2C10.275450390000021&z=4)
 
@@ -150,15 +150,20 @@ B.tech in Agricultural Engineering | July 2009 - June 2013
 
 **Manuscripts under review**
 
-1. Alewell, C., **Gupta, S.** (Joint First Author), Tang, F., Avila. A., Garcia-Reyes, J., Rascón, A, Sáez, C., Valenzuela, V., Panagos, P., Borrelli, P.: *Advancing SHERPA for integrated soil health assessment reveals widespread degradation in Mediterranean olive agroecosystems*, **European Journal of Agronomy**, in review, [2026](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7194385), [Interactive map](https://unibas.maps.arcgis.com/apps/instant/basic/index.html?appid=e46a3a415d1540da87b3876d15665288) 
+1. **Gupta, S.**, Meusburger,K., Anthony, M., Gessler, A., Alewell, C.,:Soil degradation pressure is associated with forest defoliation across Europe, **Ecological Indicator**, in review, 2026
 
-2. Liedtke, J., **Gupta, S.,** Nievergelt, F., Amrhein, V., Alewell, C.:Reviewing soil health monitoring in protected areas and implications for soil health assessment, **Environmental Monitoring and Assessment**, in review, 2026
+2. Alewell, C., **Gupta, S.** (Joint First Author), Tang, F., Avila. A., Garcia-Reyes, J., Rascón, A, Sáez, C., Valenzuela, V., Panagos, P., Borrelli, P.: *Advancing SHERPA for integrated soil health assessment reveals widespread degradation in Mediterranean olive agroecosystems*, **European Journal of Agronomy**, in review, [2026](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7194385), [Interactive map](https://unibas.maps.arcgis.com/apps/instant/basic/index.html?appid=e46a3a415d1540da87b3876d15665288) 
 
-3. Borrelli, P et al.: *Global observations reveal patterns in soil degradation across agricultural landscapes*, **Science Advances**, in review, 2026
+3. Liedtke, J., **Gupta, S.,** Nievergelt, F., Amrhein, V., Alewell, C.:Reviewing soil health monitoring in protected areas and implications for soil health assessment, **Environmental Monitoring and Assessment**, in review, 2026
 
-4. Borrelli, P et al.: *A global georeferenced inventory of gully erosion in agricultural landscapes*, **Scientific Data**, in review, 2026
+4. Borrelli, P et al.: *Global observations reveal patterns in soil degradation across agricultural landscapes*, **Nature Communications**, in review, 2026
 
-5. Groß-Schmölders, M., **Gupta, S.**, Alewell, C.,: *Assessing the potential of Sentinel-2 for Distinguishing Pristine from Drained Peatlands*, **Remote Sensing Applications: Society and Environment**, in review, 2026
+5. Borrelli, P et al.: *A global georeferenced inventory of gully erosion in agricultural landscapes*, **Scientific Data**, in review, 2026
+
+6. Groß-Schmölders, M., **Gupta, S.**, Alewell, C.,: *Assessing the potential of Sentinel-2 for Distinguishing Pristine from Drained Peatlands*, **Science of Remote Sensing**, in review, 2026
+
+
+7. Ma, Z., Kong, W., Panagos,P., **Gupta, S.**,..........Li, H: Natural acidification helps preserve soils from erosion in strongly weathered regions, **Nature Geoscience**, in review, 2026
 
 
 ## Publications (Book Chapter)
